@@ -1,0 +1,31 @@
+{
+  "name": "tg-ai-bot",
+  "version": "1.0.0",
+  "description": "Telegram AI bot using GramJS and OpenRouter",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "telegram",
+    "ai",
+    "bot",
+    "openrouter",
+    "gramjs"
+  ],
+  "author": "You",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.20",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "input": "^1.0.1",
+    "openai": "^4.28.0",
+    "telegram": "^2.21.5"
+  }
+}

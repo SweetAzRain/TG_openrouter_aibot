@@ -1,0 +1,164 @@
+# Knowledge Base: HOT Protocol Ecosystem
+
+This knowledge base compiles information on the HOT Protocol ecosystem, focusing on its core components: HOT Protocol, HOT Wallet, and HOT Craft. The data is derived from the official X (Twitter) account @hotdao_, related web sources, and recent activities. HOT is a multi-chain blockchain project emphasizing chain abstraction, seamless cross-chain interactions, and user-facing tools in the Web3 space. It operates primarily on protocols like NEAR, with expansions to other chains such as TON, Avalanche, Solana, and EVM-compatible networks.
+
+## Overview of HOT Protocol
+HOT Protocol is a Chain Signature Protocol designed for user-facing Web3 interactions. It enables seamless access to decentralized applications (dApps), cross-chain transactions, and gas fee coverage across multiple blockchains. The protocol's betanet (beta network) is currently live, allowing users to mine HOT tokens and use them for multi-chain gas payments.
+
+Key aspects:
+- **Chain Abstraction**: Users can interact with products on any chain using assets from any other chain, reducing fragmentation in the crypto ecosystem.
+- **Core Utilities**: Includes decentralized signing, wallet transfers, account recovery, and fast bridging via HOT OMNI bridge.
+- **Token Role**: HOT tokens are central, used for payments in decentralized signing, gas fees, and ecosystem incentives.
+- **Development Status**: Launched in early 2024, with ongoing integrations and updates. It has become a top multi-chain app, surpassing projects like Particle Network in user activity, with high traffic due to its Multi-Party Computation (MPC) wallet features.
+
+HOT Protocol powers infrastructure for other ecosystems, such as bridging TON to NEAR Intents.
+
+## HOT Wallet
+HOT Wallet is a non-custodial cryptocurrency wallet that provides full user control over assets. It supports multi-chain operations and integrates with the HOT Protocol for enhanced functionality.
+
+| Feature | Description |
+|---------|-------------|
+| **Non-Custodial Security** | Users retain full control; keys are stored securely on-device or via MPC. No third-party access to funds. |
+| **Multi-Chain Support** | Full integrations with chains like TON, Avalanche, Polygon, BNB Chain, Solana, Ethereum, Arbitrum, Base, and more (24+ blockchains for swaps). Supports bridges, swaps, gas refueling, and transfers. |
+| **Gas Refuel** | Pay gas fees on any chain using tokens from multi-chain balances, e.g., TON gas paid with non-TON tokens. |
+| **DeFi and NFT Tools** | Track DeFi positions across 5,000+ protocols on EVM and Solana. Includes staking for passive income, market widgets, and NFT portfolio tracking. |
+| **Security Features** | App verification (flags verified/unverified dApps), recipient wallet checks (age, balance, transaction count on EVM networks), and free SOL claims for unused tokens. |
+| **Connectivity** | Supports WalletConnect for dApp connections in mobile browsers. |
+| **Download** | Available via https://download.hot-labs.org/x  or as a browser extension. |
+
+Recent updates include TON Gas Refuel (August 9, 2025) and Avalanche integration (August 7, 2025).
+
+## HOT Craft
+HOT Craft is a chain-abstracted NFT marketplace launched in July 2025 as part of the HOT ecosystem. It allows trading of NFTs across multiple chains, starting with NEAR and expanding to Solana, EVM, and others.
+
+| Feature | Description |
+|---------|-------------|
+| **Chain Abstraction** | Trade NFTs using wallets from NEAR, Solana, or EVM chains without switching networks. |
+| **Trading Tools** | Supports buying, selling, bidding, and portfolio management. Includes live sales tracking via Telegram bot (@hotcraft_watcher). |
+| **Analytics** | View trader profiles by wallet address: NFT portfolio, trade count, volume stats, transaction history. Tags for "Sharks" (300+ trades), "Whales" ($1K+ NFT portfolio or $10K balance), and "Industry Leaders" (founders/teams). |
+| **Launchpad and Collections** | Hosts mints like @PublicAI_'s Data Babies (first collection, minted for 20 HOT, floor now ~20 NEAR/$50+). Supports contests and drops. |
+| **Updates and News** | Main page feeds latest updates. Recent: Floor ATH for Data Babies (August 12, 2025). |
+| **Access** | Available at https://hotcraft.art/.  |
+
+Beta tested with tradable NFT socks. Future expansions include new networks based on community feedback.
+
+## Key Features and Innovations
+- **Bridges and Intents**: HOT OMNI bridge for seconds-fast cross-chain transfers. Powers NEAR Intents with integrations like BNB, Polygon, TON, and Solana.
+- **Gas Coverage**: Use HOT tokens or multi-chain balances to cover fees, including partnerships like Stellar for free gas and reserves.
+- **Staking and Earning**: Staking button for passive income; track points from partners like @rhea_finance.
+- **Community and Contests**: Frequent trading contests (e.g., $20K on BNB Chain with @rhea_finance, $6K NFT contest with @PublicAI_, $10K ZCash contests). Airdrops like @rhea_finance (claimable in HOT Wallet).
+- **Widgets and UI**: Visual market widgets, DeFi tab for position tracking, and upcoming advanced features.
+- **Proposals and Governance**: Submitted proposals to ecosystems like NEAR to reduce inflation.
+
+## Integrations and Partnerships
+- **Blockchains**: NEAR, Solana, TON, Avalanche, Polygon, BNB Chain, Ethereum, Arbitrum, Base, Stellar, Zcash.
+- **Partners**: @ton_blockchain, @avax, @0xPolygon, @rhea_finance, @PublicAI_, @WalletConnect, @SiberiaNear, @BNBCHAIN.
+- **Ecosystem Tools**: Compatible with any HOT-supported wallet (e.g., HERE Wallet, HOT CLI). Strategic partnership with Stellar for gas coverage.
+
+## Token and Economics
+- **HOT Token**: Used for gas payments, signing, recovery, and incentives. Mineable via the protocol.
+- **Tokenomics Updates**: NFT holders (e.g., Data Babies) get multipliers for claiming allocations in partner projects like PublicAI.
+- **Sales and Distribution**: Token sale on CoinList. Airdrops and contests distribute rewards.
+- **No Specific Pricing Info**: For details on subscriptions or pricing, refer to official sources.
+
+## Recent Updates (July-August 2025)
+- **July Monthly Report**: Launched HOT Craft, PublicAI mint, DeFi tab, market widgets, TON-NEAR bridge, 24-chain swaps, ZCash contest, RHEA airdrop.
+- **August Highlights**: TON Gas Refuel live (Aug 9), Avalanche integration (Aug 7), PublicAI NFT contest ended (Aug 8), Data Babies floor ATH (Aug 12).
+- **Ongoing**: @rhea_finance trading contest ($20K pool, 14 days), tracking RHEA points/airdrop claims.
+
+## Additional Resources
+- **Official Website**: https://hot-labs.org/  (HOT Protocol and Wallet)
+- **NFT Marketplace**: https://hotcraft.art/ 
+- **Documentation**: https://docs.hotdao.ai/  (FAQ on HOT accounts and compatibility)
+- **X Account**: https://x.com/hotdao_  (783K+ followers, joined Feb 2024)
+- **GitHub**: https://github.com/hot-dao  (Bridge protocols and open-source tools)
+- **Community Channels**: Telegram bot for HOT Craft sales (@hotcraft_watcher), leaderboard at https://hotcraft.art/leaderboard 
+
+
+# Knowledge Base: Cryptocurrency and Blockchain Fundamentals
+
+This knowledge base provides a comprehensive overview of cryptocurrency basics, including blockchain technology, security practices (with a focus on seed phrases and private keys), common scams, and related concepts like DeFi, NFTs, mining, and staking. The information is drawn from reliable sources as of August 13, 2025, emphasizing foundational knowledge, best practices, and risk mitigation in the crypto ecosystem. It covers core principles while highlighting evolving threats and innovations.
+
+## Overview of Blockchain Technology
+Blockchain is a decentralized, distributed ledger technology that records transactions across a network of computers in a secure, immutable manner. It underpins cryptocurrencies and enables trustless systems without intermediaries like banks.
+
+Key Fundamentals:
+- **Definition and Structure**: A blockchain is a chain of blocks, each containing transaction data, a timestamp, and a cryptographic hash linking it to the previous block. This creates an immutable record, as altering one block would require changing all subsequent blocks.
+- **Decentralization**: Unlike traditional databases controlled by a single entity, blockchain operates on a peer-to-peer network of nodes, ensuring no single point of failure.
+- **Immutability and Transparency**: Once added, data cannot be altered without consensus, and the ledger is publicly viewable (in public blockchains like Bitcoin).
+- **Consensus Mechanisms**: Networks agree on transaction validity through methods like Proof-of-Work (PoW) or Proof-of-Stake (PoS). PoW involves solving computational puzzles (mining), while PoS selects validators based on staked assets.
+- **Applications Beyond Crypto**: Used in supply chain tracking, voting systems, and NFTs for verifying ownership.
+
+| Aspect | Description | Examples |
+|--------|-------------|----------|
+| **Block Components** | Transaction list, header (hash, timestamp, nonce), previous block hash. | Bitcoin blocks hold ~1-2 MB of data. |
+| **Types of Blockchains** | Public (open, like Bitcoin), Private (permissioned, for enterprises), Hybrid. | Ethereum (public), Hyperledger (private). |
+| **Challenges** | Scalability (e.g., high fees during congestion), energy consumption (PoW), regulatory issues. | Ethereum's shift to PoS reduced energy use by 99%. |
+
+## Cryptocurrencies Basics
+Cryptocurrencies are digital assets using cryptography for secure transactions, often on blockchains. They serve as money, stores of value, or utility tokens.
+
+- **Bitcoin (BTC)**: The first cryptocurrency (2009), created by Satoshi Nakamoto. It uses PoW mining for consensus, with a fixed supply of 21 million coins. Transactions are pseudonymous, verified by miners, and recorded on the blockchain.
+- **Ethereum (ETH)**: Launched in 2015, it introduced smart contracts—self-executing code for automated agreements. ETH powers the network, with applications in DeFi and NFTs. Transitioned to PoS in 2022 for efficiency.
+- **Altcoins and Tokens**: Alternatives like Solana (fast transactions), Cardano (research-driven PoS). Tokens (e.g., ERC-20 on Ethereum) represent assets or utilities.
+- **Stablecoins**: Pegged to fiat (e.g., USDC, USDT) for stability, used in trading and payments.
+- **Pros and Cons**: Pros include borderless transfers, financial inclusion; cons involve volatility, regulatory risks, and environmental impact.
+
+| Crypto Type | Key Features | Examples |
+|-------------|--------------|----------|
+| **Native Coins** | Blockchain's base currency. | BTC, ETH. |
+| **Utility Tokens** | Access services (e.g., governance, staking). | UNI (Uniswap), LINK (Chainlink). |
+| **Security Tokens** | Represent assets like stocks, regulated. | Tokenized real estate. |
+
+## Wallets and Security
+Crypto wallets store private keys for accessing funds on the blockchain. Security is paramount, as lost keys mean irreversible loss.
+
+- **Wallet Types**:
+  - **Hot Wallets**: Internet-connected (e.g., mobile apps like RockWallet, Bybit Web3). Convenient but vulnerable to hacks.
+  - **Cold Wallets**: Offline (e.g., hardware like Ledger). Safer for long-term storage.
+  - **Cloud/Keyless Wallets**: Managed by providers, no seed phrase needed, but rely on custodian security.
+
+- **Private Keys and Seed Phrases**:
+  - **Private Keys**: Cryptographic codes (e.g., 256-bit numbers) authorizing transactions. Never share them.
+  - **Seed Phrases**: 12-24 words (BIP-39 standard) generating private keys. Acts as a backup; losing it means losing access.
+  - **Best Practices**: Store offline (metal plates, fireproof safes); avoid digital photos/screenshots; use multi-signature for added security; never enter on untrusted devices.
+
+| Security Tip | Why It Matters | Implementation |
+|---------------|----------------|----------------|
+| **Use 2FA/Multi-Sig** | Prevents single-point breaches. | Hardware wallets + app authenticators. |
+| **Avoid Phishing** | Scammers mimic legit sites. | Verify URLs; use bookmarking. |
+| **Regular Backups** | Protects against device failure. | Multiple secure locations, no cloud storage. |
+
+## Common Scams and Prevention
+Crypto scams exploit hype and anonymity, causing billions in losses annually. In 2025, AI-driven scams (e.g., deepfakes) and social engineering are rising.
+
+- **Types of Scams**:
+  - **Phishing**: Fake emails/sites stealing keys/phrases. Often via social media or wallet "support."
+  - **Pump and Dump/Rug Pulls**: Inflating token prices then selling off (e.g., meme coins, celebrity endorsements like Trump-related schemes).
+  - **Fake Exchanges/Investments**: Ponzi schemes promising high returns; blackmail or impersonation scams.
+  - **Cryptojacking/Malware**: Unauthorized mining on devices.
+  - **2025 Trends**: AI deepfakes for impersonation, sports-themed meme coin hype, political manipulation (e.g., Argentina's $LIBRE rug pull).
+
+- **Prevention Tips**: Research projects (check whitepapers, team); use verified platforms; never send crypto to unsolicited requests; report to authorities (e.g., FTC).
+
+| Scam Type | How It Works | Avoidance Strategy |
+|-----------|--------------|--------------------|
+| **Phishing** | Fake links steal credentials. | Double-check URLs; use hardware wallets. |
+| **Rug Pull** | Devs abandon project after hype. | Check liquidity locks, dev transparency. |
+| **Investment Scam** | Promises unreal returns. | DYOR; avoid "guaranteed" profits. |
+
+## DeFi, NFTs, Mining, and Staking
+- **DeFi (Decentralized Finance)**: Blockchain-based financial services without banks (lending, borrowing, trading via smart contracts). Protocols like Uniswap (AMM) enable swaps; risks include smart contract vulnerabilities.
+- **NFTs**: Unique tokens representing ownership (art, collectibles). Minted on blockchains like Ethereum; used for digital provenance.
+- **Mining**: In PoW (e.g., Bitcoin), solving puzzles to validate blocks and earn rewards. Requires hardware; energy-intensive.
+- **Staking**: In PoS (e.g., Ethereum), locking assets to validate transactions and earn yields (e.g., 4-15%). Types: Direct, delegated, liquid staking.
+
+| Method | Rewards | Risks |
+|--------|---------|-------|
+| **Mining** | Block rewards + fees. | High costs, centralization. |
+| **Staking** | Yield from validation. | Slashing (penalties), lock-up periods. |
+
+## Additional Resources
+- **Learning Platforms**: Coursera Blockchain Basics, edX Professional Certificates.
+- **Security Tools**: Hardware wallets (Ledger, Trezor); scam trackers (DFPI).
+- **Communities**: Reddit (r/cryptocurrency), official docs (bitcoin.org, ethereum.org).
